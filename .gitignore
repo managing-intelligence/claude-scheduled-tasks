@@ -1,0 +1,22 @@
+# Sensitive files
+.env
+.env.local
+*.key
+*.pem
+routing_token.json
+sprint_results.jsonl
+task_output.jsonl
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
